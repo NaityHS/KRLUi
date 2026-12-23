@@ -1,9 +1,5 @@
 --[[
-	KRL UI Library
-	Style: ~70% Obsidian (deividcomsono) — flat dark scheme, thin outlines, small radius, Code font
-	       ~30% Dandy's World accent flavor (warm secondary accent, theme switch)
-	Target: Standard executors (Kawaii, etc.) via loadstring, parented to CoreGui / gethui()
-
+	BY CLAUDE|CORRECTED BY NAITYHS. READ LICENSE
 	Usage:
 		local KRL = loadstring(game:HttpGet("URL_HERE"))()
 		local Window = KRL:CreateWindow({ Title = "My Script", SubTitle = "v1.0" })
