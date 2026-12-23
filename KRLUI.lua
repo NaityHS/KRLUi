@@ -1,8 +1,5 @@
 --[[
-	KRL UI Library
-	Style: Obsidian / Dandy's World inspired (flat dark, soft accent, rounded corners)
-	Target: Standard executors (Kawaii, etc.) via loadstring, parented to CoreGui / gethui()
-
+	KRLUI FRAMEWORK | FULLY MADE BY CLAUDE. READ LICENSE
 	Usage:
 		local KRL = loadstring(game:HttpGet("URL_HERE"))()
 		local Window = KRL:CreateWindow({ Title = "My Script", SubTitle = "v1.0" })
